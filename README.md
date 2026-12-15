@@ -178,7 +178,7 @@ It can be loaded for future predictions without retraining the model.
 
 ## 👩‍💻 Author
 
-**Your Name**
+**D Tanushri**
 
 Machine Learning Project – Car Price Prediction
 
